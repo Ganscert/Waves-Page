@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { useMemo, useState } from 'react'
-import type { Producto } from '@/sanity/queries'
+import type { Producto } from '@/lib/productos'
 
 // Numero de WhatsApp (solo digitos, formato internacional). Se define en .env.local
 const WHATSAPP_NUMERO = (process.env.NEXT_PUBLIC_WHATSAPP_NUMERO || '18095551234').replace(
@@ -104,7 +104,7 @@ export default function Catalogo({ productos }: { productos: Producto[] }) {
             <div className="empty-icon">🌊</div>
             <h2>Aún no hay productos publicados</h2>
             <p>
-              Agrega productos desde el Studio de Sanity y aparecerán aquí
+              Agrega productos desde el panel de Supabase y aparecerán aquí
               automáticamente.
             </p>
           </div>

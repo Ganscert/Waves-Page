@@ -21,8 +21,10 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       {
+        // Imagenes servidas desde Supabase Storage (bucket publico `productos`).
         protocol: 'https',
-        hostname: 'cdn.sanity.io',
+        hostname: 'hkpuajomxxpqzxiqetzf.supabase.co',
+        pathname: '/storage/v1/object/public/**',
       },
     ],
   },
